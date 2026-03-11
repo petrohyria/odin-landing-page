@@ -119,4 +119,26 @@ header{
 }
 
 
+.quote-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    background-color: #e5e7eb;
 
+}
+
+.quote{
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    width: 70vw;
+}
+
+.author{
+    display: block;
+    font-size: 24px;
+    color: #1f2937;
+    font-weight: 900;
+    text-align: right;
+}
